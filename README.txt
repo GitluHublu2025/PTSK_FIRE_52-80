@@ -1,0 +1,1 @@
+Run: pip install -r requirements.txt && streamlit run app.py\nFiles included: fire_estimate.xlsx, portfolio_chart.png, app.py
